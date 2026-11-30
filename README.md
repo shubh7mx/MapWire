@@ -45,15 +45,15 @@ width treatment, 3D buildings, category POI icons and browser lifecycle helpers.
 
 ### Light theme
 
-<img src="https://raw.githubusercontent.com/shubh7mx/mapwire/main/docs/screenshots/map-light.jpg" alt="MapWire light theme showing Midtown Manhattan with roads, buildings, labels and category POI markers" width="100%">
+<img src="https://i.ibb.co/1jhN6XH/map-light.jpg" alt="MapWire light theme showing Midtown Manhattan with roads, buildings, labels and category POI markers" width="100%">
 
 ### Dark theme
 
-<img src="https://raw.githubusercontent.com/shubh7mx/mapwire/main/docs/screenshots/map-dark.jpg" alt="MapWire dark theme showing Midtown Manhattan" width="100%">
+<img src="https://i.ibb.co/hR78T8q0/map-dark.jpg" alt="MapWire dark theme showing Midtown Manhattan" width="100%">
 
 ### Search and controls
 
-<img src="https://raw.githubusercontent.com/shubh7mx/mapwire/main/docs/screenshots/map-search.jpg" alt="MapWire search site with theme controls, search box and map controls" width="100%">
+<img src="https://i.ibb.co/fYBMMCQ1/map-search.jpg" alt="MapWire search site with theme controls, search box and map controls" width="100%">
 
 ---
 
@@ -443,7 +443,6 @@ mapwire/
 │   ├── vanilla/
 │   ├── react/
 │   └── vue/
-├── docs/screenshots/         README screenshots
 ├── fonts/                    Material Icons and licence
 ├── test/                     Search and controls demo
 └── selftest.js               Offline behaviour suite
