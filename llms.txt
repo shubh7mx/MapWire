@@ -1,0 +1,46 @@
+# MapWire
+
+> Keyless OpenStreetMap maps with a Google Maps-like style, rendered by MapLibre GL JS.
+
+## Install
+
+npm install mapwire maplibre-gl
+
+## Minimal integration
+
+import * as maplibre from "maplibre-gl";
+import "maplibre-gl/dist/maplibre-gl.css";
+import "mapwire/style.css";
+import { createMap } from "mapwire";
+
+const map = await createMap({
+  maplibre,
+  container: "map",
+  center: [77.209, 28.6139],
+  zoom: 12,
+  theme: "light",
+});
+
+## API
+
+- createMap(options): Promise<MapWireMap>
+- map.setTheme("light" | "dark" | "amoled")
+- map.setStyleOptions(options)
+- map.getMapLibre(): MapLibre Map
+- map.destroy(): void
+- mapwireStyle(baseStyle, options): low-level style transform
+
+## Required conditions
+
+- Browser only, after the container exists
+- Container must have a rendered height
+- Keep MapLibre attribution visible
+- Call map.destroy() during framework cleanup
+
+## Documentation
+
+- README.md: full API and visual details
+- AGENTS.md: integration contract for coding agents
+- examples/react/App.jsx
+- examples/vue/App.vue
+- examples/vanilla/index.html

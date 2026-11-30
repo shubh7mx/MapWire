@@ -1,0 +1,12 @@
+/*
+ * MapWire layout helpers. Import MapLibre's own stylesheet separately:
+ *
+ *   import "maplibre-gl/dist/maplibre-gl.css";
+ *   import "mapwire/style.css";
+ */
+
+.mapwire-container,
+.mapwire-map {
+  position: relative;
+  min-block-size: 320px;
+}

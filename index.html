@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MapWire — open maps for any framework</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@^6.3.0/dist/maplibre-gl.css" />
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./app.css" />
+</head>
+<body>
+  <div id="map"></div>
+
+  <div class="panel">
+    <p class="title">MapWire</p>
+    <div class="seg" id="modes">
+      <button type="button" data-mode="light" class="on">Light</button>
+      <button type="button" data-mode="dark">Dark</button>
+      <button type="button" data-mode="amoled">AMOLED</button>
+    </div>
+    <label class="row"><input type="checkbox" id="topography" /> Terrain relief</label>
+    <p class="note">
+      Framework-neutral OpenStreetMap maps. OpenFreeMap tiles and MapLibre GL JS with no API key or
+      account. One createMap() call supplies the style, theme and POI icons.
+    </p>
+    <p class="error" id="error" hidden></p>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

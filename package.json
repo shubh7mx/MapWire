@@ -1,0 +1,70 @@
+{
+  "name": "mapwire",
+  "version": "0.1.0",
+  "description": "Zero-config OpenStreetMap maps with a Google Maps-like theme, rendered by MapLibre GL JS",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    },
+    "./markers": {
+      "types": "./poi-markers.d.ts",
+      "import": "./poi-markers.js",
+      "default": "./poi-markers.js"
+    },
+    "./style.css": "./style.css"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "create-map.js",
+    "mapwire.d.ts",
+    "mapwire.js",
+    "theme",
+    "poi-markers.d.ts",
+    "poi-markers.js",
+    "style.css",
+    "AGENTS.md",
+    "llms.txt",
+    "THIRD_PARTY_NOTICES.md",
+    "examples",
+    "fonts"
+  ],
+  "scripts": {
+    "test": "node selftest.js",
+    "serve": "node serve.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shubh7mx/mapwire.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shubh7mx/mapwire/issues"
+  },
+  "homepage": "https://github.com/shubh7mx/mapwire#readme",
+  "peerDependencies": {
+    "maplibre-gl": ">=5 <7"
+  },
+  "sideEffects": [
+    "./style.css"
+  ],
+  "keywords": [
+    "mapwire",
+    "maplibre",
+    "mapbox-gl",
+    "osm",
+    "openstreetmap",
+    "openfreemap",
+    "style",
+    "theme",
+    "google-maps",
+    "framework-agnostic",
+    "zero-config",
+    "ai-ready"
+  ],
+  "license": "MIT"
+}
