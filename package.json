@@ -1,6 +1,6 @@
 {
   "name": "mapwire",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Zero-config OpenStreetMap maps with a Google Maps-like theme, rendered by MapLibre GL JS",
   "type": "module",
   "main": "index.js",
