@@ -7,7 +7,7 @@
 **Zero API keys. Zero account setup. One map API for any web framework.**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-0F9D58.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/npm-v0.1.0-CB3837.svg?logo=npm&logoColor=white)](https://www.npmjs.com/package/mapwire)
+[![npm](https://img.shields.io/npm/v/mapwire.svg?logo=npm&logoColor=white)](https://www.npmjs.com/package/mapwire)
 [![MapLibre GL JS](https://img.shields.io/badge/renderer-MapLibre%20GL%20JS-396CB2.svg)](https://maplibre.org/)
 [![OpenStreetMap](https://img.shields.io/badge/data-OpenStreetMap-7EBC6F.svg)](https://www.openstreetmap.org/)
 [![No API key](https://img.shields.io/badge/API%20key-not%20required-4285F4.svg)](#-quick-start)
