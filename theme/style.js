@@ -201,13 +201,14 @@ function applyTerrain(style, palette) {
     tiles: [TERRAIN_TILE_URL],
     encoding: 'terrarium',
     tileSize: 256,
+    maxzoom: 15,
   };
   const firstRoad = style.layers.find((layer) => layer.id.startsWith('road_'));
   addNear(style, firstRoad?.id, {
     id: 'mapwire-hillshade',
     type: 'hillshade',
     source: 'mapwire-terrain',
-    maxzoom: 16,
+    maxzoom: 15,
     paint: terrainPaint,
   }, 'before');
 }
