@@ -16,7 +16,8 @@ MapWire combines **OpenStreetMap**, **OpenFreeMap vector tiles** and **MapLibre 
 small integration layer. It supplies the base style, Google Maps-inspired colour system, street
 width treatment, 3D buildings, category POI icons and browser lifecycle helpers.
 
-[Quick start](#-quick-start) · [Screenshots](#-screenshots) · [API](#-api-reference) ·
+[Live demo](https://shubh7mx.github.io/MapWire/) · [Quick start](#-quick-start) ·
+[Screenshots](#-screenshots) · [API](#-api-reference) ·
 [Themes](#-themes) · [AI agents](#-using-mapwire-with-ai-coding-agents) ·
 [Troubleshooting](#-troubleshooting)
 
@@ -42,6 +43,8 @@ width treatment, 3D buildings, category POI icons and browser lifecycle helpers.
 ---
 
 ## 📸 Screenshots
+
+**[Open the live MapWire demo](https://shubh7mx.github.io/MapWire/)**
 
 ### Light theme
 

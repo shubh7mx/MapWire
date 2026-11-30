@@ -45,7 +45,7 @@
   "bugs": {
     "url": "https://github.com/shubh7mx/mapwire/issues"
   },
-  "homepage": "https://github.com/shubh7mx/mapwire#readme",
+  "homepage": "https://shubh7mx.github.io/MapWire/",
   "peerDependencies": {
     "maplibre-gl": ">=5 <7"
   },
