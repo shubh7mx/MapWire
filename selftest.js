@@ -293,6 +293,8 @@ const agents = await read('./AGENTS.md');
 const llms = await read('./llms.txt');
 const readme = await read('./README.md');
 const thirdParty = await read('./THIRD_PARTY_NOTICES.md');
+const smoke = await read('./smoke.mjs');
+const ci = await read('./.github/workflows/ci.yml');
 const packageJson = JSON.parse(await read('./package.json'));
 const license = await read('./LICENSE');
 ok('agent instructions use createMap', agents.includes('createMap(') && agents.includes('map.destroy()'));
@@ -303,6 +305,8 @@ ok('licence file is MIT', license.includes('MIT License') && license.includes('P
 ok('icon font licence notice', readme.includes('Apache-2.0'));
 ok('third-party notice separates licences', thirdParty.includes('Material Icons') && thirdParty.includes('Apache License, Version 2.0') && thirdParty.includes('MIT License'));
 ok('icon font exists', (await readFile(fileURLToPath(new URL('./fonts/MaterialIcons-Regular.ttf', import.meta.url)))).length > 100000);
+ok('browser smoke test covers tiles', smoke.includes('.pbf') && smoke.includes('attribution'));
+ok('CI covers tests, types and browser', ci.includes('npm test') && ci.includes('tsc --noEmit') && ci.includes('node smoke.mjs'));
 
 console.log((failures ? failures + ' FAILED, ' : '') + checks + ' checks, ' + light.layers.length + ' output layers');
 if (failures) process.exitCode = 1;

@@ -36,7 +36,7 @@ width treatment, 3D buildings, category POI icons and browser lifecycle helpers.
 | 📍 | **Category POI icons** — Material Icons with category colours and pastel dark-mode labels |
 | 🧩 | **Framework-neutral** — vanilla JS, React, Vue, Svelte, Angular, Astro and Nuxt |
 | 🤖 | **AI-agent ready** — machine-readable API index and a dedicated integration contract |
-| 🧪 | **Offline test suite** — 93 checks without downloading map data |
+| 🧪 | **Offline test suite** — 95 checks without downloading map data |
 | 📦 | **Tiny surface area** — one main function and one peer dependency |
 
 ---
@@ -467,7 +467,7 @@ The offline suite covers:
 * createMap lifecycle, theme switching and cleanup
 * Licence files, agent docs and public integration paths
 
-Current result: **93 checks passing**.
+Current result: **95 checks passing**.
 
 ---
 
