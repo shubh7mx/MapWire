@@ -26,11 +26,15 @@ try {
 }
 
 if (map) {
-  document.querySelector('header').addEventListener('click', (event) => {
+  document.querySelector('.test-actions').addEventListener('click', (event) => {
     const button = event.target.closest('button[data-mode]');
     if (!button) return;
     map.setTheme(button.dataset.mode);
-    for (const item of document.querySelectorAll('button[data-mode]')) item.classList.toggle('on', item === button);
+    for (const item of document.querySelectorAll('button[data-mode]')) {
+      const selected = item === button;
+      item.classList.toggle('on', selected);
+      item.setAttribute('aria-pressed', String(selected));
+    }
   });
 
   document.getElementById('relief').addEventListener('change', (event) => {
@@ -45,19 +49,28 @@ if (map) {
     map.flyTo({ center: [longitude, latitude], zoom, pitch: START.pitch });
   };
 
+  const choose = (place) => {
+    results.hidden = true;
+    input.value = place.name;
+    goTo(place.lon, place.lat, place.zoom);
+  };
+
   const showResults = (places) => {
     results.replaceChildren();
     for (const place of places) {
       const item = document.createElement('li');
+      item.tabIndex = 0;
       const name = document.createElement('strong');
       name.textContent = place.name;
       const detail = document.createElement('small');
       detail.textContent = place.display_name;
       item.append(name, detail);
-      item.addEventListener('click', () => {
-        results.hidden = true;
-        input.value = place.name;
-        goTo(place.lon, place.lat, place.zoom);
+      item.addEventListener('click', () => choose(place));
+      item.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          choose(place);
+        }
       });
       results.append(item);
     }

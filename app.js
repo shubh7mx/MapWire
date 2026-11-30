@@ -6,7 +6,7 @@ import * as maplibre from 'https://unpkg.com/maplibre-gl@^6.3.0/dist/maplibre-gl
 import { createMap } from './index.js';
 
 const START = {
-  center: [-73.9857, 40.7484], // Midtown Manhattan, for the 3D buildings
+  center: [-73.9857, 40.7484],
   zoom: 15.8,
   pitch: 45,
 };
@@ -20,11 +20,20 @@ try {
   });
   map.addControl(new maplibre.NavigationControl({ visualizePitch: true }));
 
+  const currentTheme = document.getElementById('current-theme');
+  const hideHint = () => document.querySelector('.map-hint')?.classList.add('gone');
+  map.once('dragstart', hideHint);
+
   document.getElementById('modes').addEventListener('click', (event) => {
     const button = event.target.closest('button[data-mode]');
     if (!button) return;
     map.setTheme(button.dataset.mode);
-    for (const item of document.querySelectorAll('#modes button')) item.classList.toggle('on', item === button);
+    currentTheme.textContent = button.textContent;
+    for (const item of document.querySelectorAll('#modes button')) {
+      const selected = item === button;
+      item.classList.toggle('on', selected);
+      item.setAttribute('aria-pressed', String(selected));
+    }
   });
 
   document.getElementById('topography').addEventListener('change', (event) => {
