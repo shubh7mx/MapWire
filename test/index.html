@@ -4,17 +4,17 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#f7f6f3" />
-  <title>MapWire — explore</title>
+  <title>MapWire</title>
   <link rel="icon" href="data:," />
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@^6.3.0/dist/maplibre-gl.css" />
   <link rel="stylesheet" href="../style.css" />
   <link rel="stylesheet" href="../app.css" />
 </head>
 <body>
-  <div id="map" aria-label="Interactive MapWire map"></div>
+  <div id="map" role="region" aria-label="Interactive MapWire map"></div>
 
-  <header class="test-header">
-    <a class="test-brand" href="../" aria-label="Back to MapWire home">
+  <header class="topbar search-topbar">
+    <a class="brand-chip" href="../" aria-label="MapWire home">
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none">
           <path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5v-9Z" />
@@ -30,17 +30,14 @@
         <path d="m12.4 12.4 4 4" />
       </svg>
       <input id="q" type="search" aria-label="Search a place" placeholder="Search a place" autocomplete="off" />
-      <kbd>Enter</kbd>
       <ul class="results" id="results" hidden></ul>
     </div>
 
-    <div class="test-actions">
-      <div class="segmented" id="themes" aria-label="Map appearance">
-        <button type="button" data-mode="light" class="on" aria-pressed="true">Light</button>
-        <button type="button" data-mode="dark" aria-pressed="false">Dark</button>
-        <button type="button" data-mode="amoled" aria-pressed="false">Black</button>
-      </div>
-      <label class="compact-toggle">
+    <div class="controls" id="themes" aria-label="Map appearance">
+      <button type="button" data-mode="light" class="on" aria-pressed="true">Light</button>
+      <button type="button" data-mode="dark" aria-pressed="false">Dark</button>
+      <button type="button" data-mode="amoled" aria-pressed="false">Black</button>
+      <label class="relief">
         <input id="relief" type="checkbox" />
         Relief
       </label>
@@ -50,9 +47,7 @@
   <div class="notice" id="notice" hidden>
     <div>
       <p>Map services are unavailable.</p>
-      <p>The base style, tiles and MapLibre are loaded over the network.</p>
       <p id="notice-why"></p>
-      <p>Serve the project over HTTP: <code>node ../serve.js</code></p>
     </div>
   </div>
 

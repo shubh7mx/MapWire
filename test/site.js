@@ -26,7 +26,7 @@ try {
 }
 
 if (map) {
-  document.querySelector('.test-actions').addEventListener('click', (event) => {
+  document.getElementById('themes').addEventListener('click', (event) => {
     const button = event.target.closest('button[data-mode]');
     if (!button) return;
     map.setTheme(button.dataset.mode);

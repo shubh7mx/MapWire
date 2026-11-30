@@ -4,65 +4,38 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#f7f6f3" />
-  <title>MapWire — open maps for any framework</title>
+  <title>MapWire</title>
   <link rel="icon" href="data:," />
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@^6.3.0/dist/maplibre-gl.css" />
   <link rel="stylesheet" href="./style.css" />
   <link rel="stylesheet" href="./app.css" />
 </head>
 <body>
-  <div id="map" aria-label="Interactive MapWire map"></div>
+  <div id="map" role="region" aria-label="Interactive MapWire map"></div>
 
-  <aside class="demo-panel" aria-label="MapWire demo controls">
-    <header class="brand">
+  <header class="topbar">
+    <div class="brand-chip">
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none">
           <path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5v-9Z" />
           <path d="m4 7.5 8 4.5 8-4.5M12 12v9" />
         </svg>
       </span>
-      <span class="wordmark">MapWire</span>
-      <span class="live-status"><i></i> Live</span>
-    </header>
-
-    <div class="intro">
-      <p class="eyebrow">Open mapping, refined</p>
-      <h1>Maps that fit.</h1>
-      <p class="description">
-        OpenStreetMap styling for any framework. No keys, accounts or billing setup.
-      </p>
+      <span>MapWire</span>
     </div>
 
-    <div class="controls">
-      <div class="control-heading">
-        <span>Appearance</span>
-        <output id="current-theme">Light</output>
-      </div>
-      <div class="segmented" id="modes" aria-label="Map appearance">
-        <button type="button" data-mode="light" class="on" aria-pressed="true">Light</button>
-        <button type="button" data-mode="dark" aria-pressed="false">Dark</button>
-        <button type="button" data-mode="amoled" aria-pressed="false">Black</button>
-      </div>
-
-      <label class="switch-row">
-        <span>
-          Terrain relief
-          <small>Optional shaded topography</small>
-        </span>
+    <div class="controls" id="modes" aria-label="Map appearance">
+      <button type="button" data-mode="light" class="on" aria-pressed="true">Light</button>
+      <button type="button" data-mode="dark" aria-pressed="false">Dark</button>
+      <button type="button" data-mode="amoled" aria-pressed="false">Black</button>
+      <label class="relief">
         <input id="topography" type="checkbox" />
-        <span class="switch" aria-hidden="true"></span>
+        Relief
       </label>
     </div>
+  </header>
 
-    <footer class="panel-footer">
-      <span>MapLibre</span>
-      <span aria-hidden="true">/</span>
-      <span>OpenStreetMap</span>
-    </footer>
-    <p class="error" id="error" role="status" aria-live="polite" hidden></p>
-  </aside>
-
-  <p class="map-hint" aria-hidden="true">Drag to explore</p>
+  <p class="error" id="error" role="status" aria-live="polite" hidden></p>
   <script type="module" src="./app.js"></script>
 </body>
 </html>

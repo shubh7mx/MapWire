@@ -20,15 +20,10 @@ try {
   });
   map.addControl(new maplibre.NavigationControl({ visualizePitch: true }));
 
-  const currentTheme = document.getElementById('current-theme');
-  const hideHint = () => document.querySelector('.map-hint')?.classList.add('gone');
-  map.once('dragstart', hideHint);
-
   document.getElementById('modes').addEventListener('click', (event) => {
     const button = event.target.closest('button[data-mode]');
     if (!button) return;
     map.setTheme(button.dataset.mode);
-    currentTheme.textContent = button.textContent;
     for (const item of document.querySelectorAll('#modes button')) {
       const selected = item === button;
       item.classList.toggle('on', selected);
