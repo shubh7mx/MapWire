@@ -64,10 +64,10 @@ button:focus-visible,
 
 .brand-chip {
   display: flex;
-  height: 40px;
+  height: 42px;
   align-items: center;
   gap: 8px;
-  padding: 0 12px 0 7px;
+  padding: 8px 12px 8px 7px;
   border-radius: 8px;
   color: var(--ink);
   font-size: 13px;
@@ -97,7 +97,7 @@ button:focus-visible,
 
 .controls {
   display: flex;
-  height: 40px;
+  height: 42px;
   align-items: center;
   gap: 2px;
   margin-left: auto;
@@ -113,7 +113,7 @@ button:focus-visible,
   border-radius: 5px;
   background: transparent;
   color: var(--muted);
-  font-size: 10.5px;
+  font-size: 11px;
   cursor: pointer;
 }
 
@@ -179,7 +179,7 @@ button:focus-visible,
   position: relative;
   display: flex;
   width: min(380px, 34vw);
-  height: 40px;
+  height: 42px;
   align-items: center;
   gap: 9px;
   margin-left: 60px;
@@ -329,25 +329,25 @@ button:focus-visible,
 
   .controls {
     min-width: 0;
-    height: 40px;
+    height: 42px;
     flex: 1;
     justify-content: flex-end;
   }
 
   .controls button {
     padding: 0 8px;
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .relief {
     gap: 4px;
     padding: 0 6px;
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .search-topbar {
     display: grid;
-    grid-template-columns: 40px 1fr;
+    grid-template-columns: auto 1fr;
   }
 
   .search {
@@ -358,4 +358,23 @@ button:focus-visible,
   }
 
   .results { top: 46px; }
+}
+
+@media (max-width: 360px) {
+  .brand-chip {
+    gap: 6px;
+    padding-right: 6px;
+    font-size: 12.5px;
+  }
+
+  .controls button {
+    padding: 0 5px;
+  }
+
+  .relief {
+    gap: 3px;
+    padding: 0 4px;
+  }
+
+  .slider { width: 26px; }
 }
